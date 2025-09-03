@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galaxia Gaming - Tu Portal al Futuro</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="inicio" class="hero">
+        <nav class="navbar">
+            <div class="logo">Galaxia Gaming</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#juegos">Juegos</a></li>
+                <li><a href="#torneos">Torneos</a></li>
+                <li><a href="#comunidad">Comunidad</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="hero-content">
+            <h1 class="hero-title">Bienvenido a la Galaxia Gaming</h1>
+            <p class="hero-subtitle">Explora mundos infinitos, desafía límites y conquista el universo del gaming</p>
+            <a href="#juegos" class="cta-button">Descubre Juegos</a>
+        </div>
+        <div class="particles" id="particles"></div>
+    </header>
+
+    <section id="juegos" class="games-section">
+        <h2>Juegos Destacados</h2>
+        <div class="games-grid">
+            <div class="game-card">
+                <div class="game-image" style="background-image: url('https://via.placeholder.com/300x200/4a0e4e/ffffff?text=Cyber+Warfare')"></div>
+                <h3>Cyber Warfare</h3>
+                <p>Batallas épicas en un mundo cyberpunk. Tecnología avanzada y acción incesante.</p>
+                <button class="play-button">Jugar Ahora</button>
+            </div>
+            <div class="game-card">
+                <div class="game-image" style="background-image: url('https://via.placeholder.com/300x200/0e4a4e/ffffff?text=Space+Odyssey')"></div>
+                <h3>Space Odyssey</h3>
+                <p>Viaja por galaxias desconocidas en esta aventura espacial inolvidable.</p>
+                <button class="play-button">Jugar Ahora</button>
+            </div>
+            <div class="game-card">
+                <div class="game-image" style="background-image: url('https://via.placeholder.com/300x200/4e0e0e/ffffff?text=Dragon+Realm')"></div>
+                <h3>Dragon Realm</h3>
+                <p>Domina dragones míticos y salva reinos en este RPG fantástico.</p>
+                <button class="play-button">Jugar Ahora</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="torneos" class="tournaments-section">
+        <h2>Torneos Épicos</h2>
+        <div class="tournament-info">
+            <div class="tournament-card">
+                <h3>Campeonato Galáctico</h3>
+                <p>Únete a los mejores jugadores en competencias intergalácticas. Premios millonarios y gloria eterna.</p>
+                <div class="countdown" id="countdown">Próximo torneo en: 5d 12h 30m</div>
+                <button class="register-button">Registrarse</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="comunidad" class="community-section">
+        <h2>Únete a la Comunidad</h2>
+        <div class="community-content">
+            <div class="community-text">
+                <p>Conecta con gamers de todo el universo. Comparte estrategias, forma alianzas y crea recuerdos inolvidables.</p>
+                <a href="#" class="social-link">Discord</a>
+                <a href="#" class="social-link">Reddit</a>
+                <a href="#" class="social-link">Twitch</a>
+            </div>
+            <div class="community-image"></div>
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <h2>Contacto</h2>
+        <div class="contact-grid">
+            <form id="contactForm" class="contact-form" novalidate>
+                <label for="name">Nombre</label>
+                <input type="text" id="name" name="name" required minlength="2" placeholder="Tu nombre">
+
+                <label for="email">Correo</label>
+                <input type="email" id="email" name="email" required placeholder="tucorreo@ejemplo.com">
+
+                <label for="message">Mensaje</label>
+                <textarea id="message" name="message" rows="6" required placeholder="¿En qué podemos ayudarte?"></textarea>
+
+                <button type="submit" class="submit-button">Enviar Mensaje</button>
+                <div id="contactSuccess" class="contact-success" role="status" aria-live="polite" hidden>Gracias — tu mensaje fue enviado (simulado).</div>
+            </form>
+
+            <div class="contact-info">
+                <p>¿Preguntas sobre torneos o colaboración? Escríbenos y te responderemos pronto.</p>
+                <ul>
+                    <li><strong>Correo:</strong> contacto@galaxiagaming.example</li>
+                    <li><strong>Discord:</strong> discord.gg/galaxia</li>
+                    <li><strong>Twitch:</strong> twitch.tv/galaxiagaming</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Galaxia Gaming. Todos los derechos reservados.</p>
+        <div class="footer-links">
+            <a href="#">Política de Privacidad</a>
+            <a href="#">Términos de Servicio</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
